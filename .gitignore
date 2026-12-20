@@ -1,0 +1,15 @@
+# Python virtual environment (big, machine-specific; rebuild with pip)
+.venv/
+
+# Python bytecode cache
+__pycache__/
+*.pyc
+
+# The SQLite database you'll build in Step 5 (can be regenerated)
+rag.db
+
+# Secrets, in case you ever create one
+.env
+
+# macOS clutter
+.DS_Store
