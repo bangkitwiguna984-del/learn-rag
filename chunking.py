@@ -72,7 +72,7 @@ def pack(pieces, max_chars, sep):
     return groups
 
 
-def chunk_documents(doc, max_chars=500):
+def chunk_document(doc, max_chars=500):
     chunks = []
     for heading, body in split_sections(doc["text"]):
         paragraphs = []
@@ -105,7 +105,7 @@ if __name__ == "__main__":
         print(repr(c), "\n")
 
     print("--- Approach 2: structure-aware chunks ---")
-    all_chunks = [c for d in docs for c in chunk_documents(d)]
+    all_chunks = [c for d in docs for c in chunk_document(d)]
     for c in all_chunks:
         print(
             f"[{c['source']} # {c['index']}]{len(c['text']):>3} chars | {c['section']}")
