@@ -22,7 +22,7 @@ DB_PATH = ROOT / "rag.db"
 
 CLAUDE_MODEL = "claude-sonnet-5-5"
 
-EMBED_PROVIDER = os.getenv("AWS_REGION", "us-east-1")
+EMBED_PROVIDER = os.getenv("EMBED_PROVIDER", "local")
 AWS_REGION = os.getenv("AWS_REGION", "us-east-1")
 EMBED_MODEL = "amazon.titan-embed-text-v2:0"
 LOCAL_EMBED_MODEL = "all-MiniLM-L6-v2"
