@@ -10,7 +10,7 @@ if EMBED_PROVIDER == "bedrock":
     bedrock = boto3.client("bedrock-runtime", region_name=AWS_REGION)
 else:
     from sentence_transformers import SentenceTransformer
-    local_model = SentenceTransformer(LOCAL_EMBED_MODEL)
+    local_model = SentenceTransformer(LOCAL_EMBED_MODEL, local_files_only=True)
 
 
 # Embed one text
